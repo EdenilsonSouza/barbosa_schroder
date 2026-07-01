@@ -567,7 +567,6 @@ a {
   
 }
 
-
 /* Carrossel de depoimentos */
 .testimonial-carousel{display:flex;align-items:center;gap:15px;margin-top:34px}
 .testimonial-track{overflow:hidden;flex:1}
