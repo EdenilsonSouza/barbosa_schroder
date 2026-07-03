@@ -726,3 +726,21 @@ a {
     min-height: 300px;
   }
 }
+
+/*Credito desenvolvedor*/
+
+.developer {
+  margin-top: 10px;
+  font-size: 0.6rem;
+  color: #bbb;
+}
+
+.developer a {
+  color: #d4af37;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.developer a:hover {
+  color: #fff;
+}
